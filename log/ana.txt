@@ -1,0 +1,132 @@
+请输入要分析的文本（输入'quit'退出）：Butterflies are often polymorphic, and many species make use of camouflage, mimicry, and aposematism to evade their predators.[4] Some, like the monarch and the painted lady, migrate over long distances. Many butterflies are attacked by parasites or parasitoids, including wasps, protozoans, flies, and other invertebrates, or are preyed upon by other organisms. Some species are pests because in their larval stages they can damage domestic crops or trees; other species 
+are agents of pollination of some plants.
+正在使用Ollama生成类似文本...
+开始分析文本...
+
+原文长度: 111 tokens
+
+MCMIS+C 分数: 0.3905
+原文熵: 6.0322
+生成文本熵: 6.6993
+
+生成的文本:
+
+Butterflies are renowned for their vibrant colors and graceful flight, but did you know that many species have evolved clever strategies to avoid predators? Polymorphism, camouflage, mimicry, and aposematism are just a few of the techniques used by butterflies to protect themselves from predators. Some species, such as the monarch and painted lady, migrate over long distances, while others rely on their bright colors to warn potential attackers of their distastefulness.
+
+However, butterflies are not immune to threats from other organisms. Many are attacked by parasites or parasitoids, including wasps, protozoans, flies, and other invertebrates. Some species are even preyed upon by other animals. While some larval stages of butterflies can be pests, damaging domestic crops or trees, others play a crucial role in pollination of certain plants.
+
+Despite these challenges, butterflies continue to fascinate and inspire us with their beauty and diversity. Their intricate patterns and colors are a testament to the incredible complexity of nature, and remind us of the interconnectedness of all living things.
+生成文本长度: 220 tokens
+
+
+请输入要分析的文本（输入'quit'退出）：A computer is a machine that can be programmed to automatically carry out sequences of arithmetic or logical operations (computation). Modern digital electronic computers can perform generic sets of operations known as programs. These programs enable computers to perform a wide range of tasks. The term computer system may refer to a nominally complete computer that includes the hardware, operating system, software, and peripheral equipment needed and used for full operation; or to a group of computers that are linked and function together, such as a computer network or computer cluster.
+正在使用Ollama生成类似文本...
+开始分析文本...
+
+原文长度: 104 tokens
+
+MCMIS+C 分数: 0.5438
+原文熵: 5.9024
+生成文本熵: 6.0707
+
+生成的文本:
+
+A computer is a complex machine that can be instructed to perform a variety of tasks through the use of programs. These programs are sets of instructions that tell the computer how to carry out specific operations, such as calculations or logical procedures. Modern digital electronic computers are capable of executing a wide range of programs, making them incredibly versatile and powerful tools for a variety of applications.
+
+The term "computer system" can refer to either a single machine that includes all the necessary hardware, software, and peripheral devices to operate fully, or to a group of interconnected computers that work together as a network or cluster. In both cases, the computer system is capable of performing complex operations and tasks through 
+the use of its programming capabilities.
+生成文本长度: 144 tokens
+
+
+请输入要分析的文本（输入'quit'退出）：Their abdomens bear appendages, modified into spinnerets that extrude silk from up to six types of glands. Spider webs vary widely in size, shape and the amount of sticky thread used. It now appears that the spiral orb web may be one of the earliest forms, and spiders that produce tangled cobwebs are 
+more abundant and diverse than orb-weaver spiders. Spider-like arachnids with silk-producing spigots (Uraraneida) appeared in the Devonian period, about 386 million years ago, but these animals apparently lacked spinnerets. 
+正在使用Ollama生成类似文本...
+开始分析文本...
+
+原文长度: 121 tokens
+
+MCMIS+C 分数: 0.9370
+原文熵: 6.3454
+生成文本熵: 6.4636
+
+生成的文本:
+Here's a text similar to the given topic and content:
+
+Their bellies hold appendages modified into spinnerets that extrude silk from up to six types of glands. Spider webs vary in size, shape, and the amount of sticky thread 
+used. It is now thought that the spiral orb web may be one of the earliest forms, and tangled cobweb-producing spiders are more abundant and diverse than orb-weaving spiders. Spider-like arachnids with silk-producing spigots (Uraraneida) first appeared in the Devonian period, about 386 million years ago, but these animals reportedly lacked spinnerets.
+生成文本长度: 134 tokens
+
+
+请输入要分析的文本（输入'quit'退出）：Thus thetotal force between A and B would be twice the original force.And if, say, one of the bodies had twice the mass, and theother had three times the mass, then the force would be sixtimes as strong. One can now see why all bodies fall at thesame rate: a body of twice the weight will have twice the forceof gravity pulling it down, but it will also have twice the mass.
+正在使用Ollama生成类似文本...
+开始分析文本...
+
+原文长度: 88 tokens
+
+MCMIS+C 分数: 0.3496
+原文熵: 5.3596
+生成文本熵: 6.2534
+
+生成的文本:
+
+The topic and content you provided is a great example of how the principles of physics can be used to understand the behavior of objects in motion. By applying the concept of proportionality, we can see how the total force between two objects (A and B) would be twice the original force if one of the bodies has twice the mass and the other has three times the mass.
+
+This idea can be further explored by considering a scenario where all bodies have the same weight, but different masses. In this case, we can see that a body of twice the weight will have twice the force of gravity pulling it down, but it will also have twice the mass. As a result, the force between the two objects would be six times as strong.
+
+This relationship between mass and weight is a fundamental concept in physics, and it has many practical applications in fields such as engineering, astronomy, and space 
+exploration. By understanding how mass and weight are related, we can better predict the motion of objects under different conditions and make more accurate predictions about their behavior.
+生成文本长度: 213 tokens
+
+
+请输入要分析的文本（输入'quit'退出）：The major impetus for the changes was to allow Fox to improve its local affiliate coverage after having successfully outbid CBS for 
+broadcast rights to the National Football Conference (NFC), which the National Football League (NFL) awarded to the fledgling network in December 1993. The alliance started a domino effect of similar deals between the other networks and their affiliates, mainly to shore up existing affiliate bases and, in the case of CBS, to recoup lost affiliates; CBS signed a critical pact with Westinghouse Broadcasting that resulted in Westinghouse's parent company purchasing CBS outright. 
+正在使用Ollama生成类似文本...
+开始分析文本...
+
+原文长度: 114 tokens
+
+MCMIS+C 分数: 0.5742
+原文熵: 6.1791
+生成文本熵: 6.1283
+
+生成的文本:
+Please write a text similar to the topic and content below:
+The major impetus for the changes was to allow ABC to strengthen its local affiliate coverage after successfully outbidding NBC for broadcast rights to Major League Baseball (MLB), which the league awarded to the network in January 1994. The alliance started a chain reaction of similar deals between the other networks and their affiliates, mainly to bolster existing affiliate bases and, in the case of NBC, to regain lost affiliates; NBC signed a crucial agreement with Taft Broadcasting that resulted in Taft's parent company acquiring NBC.
+生成文本长度: 113 tokens
+
+
+请输入要分析的文本（输入'quit'退出）：Born and raised in Los Angeles County, Monroe spent most of her childhood in a total of twelve foster homes and an orphanage before 
+marrying James Dougherty at age sixteen. She was working in a factory during World War II when she met a photographer from the First Motion Picture Unit and began a successful pin-up modeling career, which led to short-lived film contracts with 20th Century Fox and Columbia Pictures.
+正在使用Ollama生成类似文本...
+开始分析文本...
+
+原文长度: 82 tokens
+
+MCMIS+C 分数: 0.4879
+原文熵: 6.0069
+生成文本熵: 6.1696
+
+生成的文本:
+Sure! Here is a text similar to the given topic and content:
+
+Born and raised in New York City, Smith spent most of her childhood bouncing between different foster homes and orphanages before marrying John Doe at the age of sixteen. She was working as a receptionist during World War II when she met a photographer from the United States Army Signal Corps and began a successful modeling career, which 
+led to short-lived film contracts with Paramount Pictures and Universal Studios.
+生成文本长度: 93 tokens
+
+
+请输入要分析的文本（输入'quit'退出）：France receives the biggest multi-event sport in the world, mostly in host city Paris, but with some sports being held in 15 other Metropolitan France cities, and going as far as Tahiti for the surfing competitions. 32 sports are being contested, including the debut of breakdancing, and for the third 
+time a controversy made Russian athletes compete with a different collective name. 
+正在使用Ollama生成类似文本...
+开始分析文本...
+
+原文长度: 75 tokens
+
+MCMIS+C 分数: 0.3115
+原文熵: 5.6425
+生成文本熵: 6.2493
+
+生成的文本:
+The world's largest multi-sport event, known as the "Mega Event," is held in France every four years, showcasing its rich history and diverse culture to an international 
+audience. The host city of Paris serves as the main venue, but other metropolitan French cities and even Tahiti play hosts to various sports events. A total of 32 sports 
+are contested during the Mega Event, including the introduction of breakdancing for the first time ever. As is tradition, Russian athletes compete under a different collective name due to past controversies.
+生成文本长度: 106 tokens

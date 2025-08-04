@@ -1,0 +1,34 @@
+[
+    {
+      "text": "Earth is the third planet from the Sun and the only astronomical object known to harbor life. This is enabled by Earth being an ocean world, the only one in the Solar System sustaining liquid surface water. Almost all of Earth's water is contained in its global ocean, covering 70.8% of Earth's crust. The remaining 29.2% of Earth's crust is land, most of which is located in the form of continental landmasses within Earth's land hemisphere. Most of Earth's land is somewhat humid and covered by vegetation, while large sheets of ice at Earth's polar deserts retain more water than Earth's groundwater, lakes, rivers and atmospheric water combined. Earth's crust consists of slowly moving tectonic plates, which interact to produce mountain ranges, volcanoes, and earthquakes. Earth has a liquid outer core that generates a magnetosphere capable of deflecting most of the destructive solar winds and cosmic radiation.",
+      "label": "0"
+    },
+    {
+      "text": "Butterflies are renowned for their impressive diversity in coloration and patterns, which serve as defense mechanisms aqainst predators. Many species exhibit polymorphism, where individuals with different coloration patterns coexist within the same population. This camouflage helps butterflies blend in with their surroundings, reducing their visibility to predators. Mimicry is another strategy used by butterflies, where they imitate the appearance of other insects or objects to avoid detection. Aposematism is a type of warning coloration that advertises the unpalatability of the butterfly to potential predators.",
+      "label": "1"
+    },
+    {
+        "text": "Earth, the third planet from the Sun, is a unique celestial body that supports an extraordinary diversity of life. With a diameter of about 12,742 kilometers, it is the fifth-largest planet in our solar system. Earth's atmosphere is composed primarily of nitrogen and oxygen, creating a protective layer that regulates temperature and shields the surface from harmful solar radiation.The planet is characterized by its dynamic surface, which features vast oceans covering approximately 71% of its area, alongside continents rich in geological variety. Mountain ranges, deserts, forests, and polar ice caps all contribute to Earth's diverse ecosystems, each teeming with life adapted to specific environments. The planet’s climate varies widely, influenced by latitude, altitude, and ocean currents, resulting in distinct weather patterns.Earth’s geology is marked by plate tectonics, which shape its surface over millions of years, creating landforms and triggering geological phenomena such as earthquakes and volcanic eruptions. This continuous cycle of change has shaped the planet's landscape and influenced the evolution of its inhabitants.",
+        "label": "1"
+      },   
+      {
+        "text": "The trolley problem is a philosophical thought experiment that explores the ethical implications of decision-making in life-and-death scenarios. In this dilemma, one must choose between pulling a lever to divert a runaway trolley onto a track where it will kill one person instead of allowing it to continue on its current path, which would result in the deaths of five people. This scenario raises profound questions about utilitarianism versus deontological ethics, challenging the value of individual lives and the morality of actions versus inactions. The concept was popularized by philosopher Judith Jarvis Thomson in the 1970s, who used it to illustrate the complexities of moral reasoning. Her work prompted extensive debate in ethical theory, emphasizing how situational context can influence moral judgments and the tension between outcomes and moral rules.",
+        "label": "1"
+      },   
+      {
+        "text": "Ozone is a triatomic molecule with the chemical formula O3, consisting of three oxygen atoms bonded together. It exists primarily in the stratosphere, forming a layer that protects the Earth from the sun's harmful ultraviolet radiation. Ozone plays a crucial role in the atmosphere, absorbing most of the sun's UV-B and UV-C rays, thus preventing them from reaching the surface. While ozone is beneficial in the stratosphere, at ground level it acts as a harmful pollutant, contributing to smog and respiratory problems. Ozone can be formed through chemical reactions between volatile organic compounds (VOCs) and nitrogen oxides (NOx) in the presence of sunlight. Its concentration in the atmosphere can vary significantly, influenced by human activities and natural processes.",
+        "label": "1"
+      }, 
+      {
+        "text": "Groupthink is a psychological phenomenon that arises when a group prioritizes consensus and harmony over critical analysis, leading to flawed or irrational decision-making. The desire for cohesiveness can drive members to suppress dissenting viewpoints and overlook potential risks. As a result, the group may sidestep conflict and arrive at a unanimous decision without thoroughly assessing the alternatives or consequences. This can hinder innovation and reduce the quality of the outcomes, as the emphasis on agreement often stifles constructive debate and critical thinking.",
+        "label": "1"
+      }, 
+      {
+        "text": "Quantum mechanics is a captivating area of physics that delves into the fundamental principles governing the behavior of matter and energy at the smallest scales. This field explores phenomena such as wave-particle duality, superposition, and entanglement, which challenge our classical understanding of reality. Quantum mechanics applies not only to subatomic particles but also to larger systems, leading to the development of technologies like quantum computing, lasers, and magnetic resonance imaging. By investigating the intricacies of quantum behavior, researchers can unlock new possibilities in various disciplines, including materials science, cryptography, and information technology, paving the way for innovations that could reshape our world.",
+        "label": "1"
+      }, 
+      {
+        "text": "The modern Paralympic Games are a prominent series of international sporting events for athletes with disabilities. They occur shortly after the Olympic Games and feature summer and winter sports competitions, showcasing the incredible talents of athletes from various backgrounds. The Paralympics are regarded as a major global sporting event, with participation from over 160 nations representing different abilities and classifications. Typically, these Games take place every four years and are held in the same host city as the Olympics, promoting inclusivity and awareness of adaptive sports. Since their inception, the Paralympics have evolved into a celebrated platform, highlighting the determination and skill of athletes with disabilities on the world stage.",
+        "label": "1"
+      }
+  ]
